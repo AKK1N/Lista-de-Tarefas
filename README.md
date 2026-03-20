@@ -24,7 +24,7 @@ O script funciona via linha de comando (terminal) e permite:
 ## 📖 Como executar o projeto
 
 1. Certifique-se de ter o **Python** instalado em sua máquina.
-2. Clone este repositório ou baixe o arquivo `gerenciador.py`.
+2. Clone este repositório ou baixe o arquivo `to_do_list.py`.
 3. Abra o terminal na pasta do arquivo e execute o comando:
    ```bash
    python to_do_list.py
