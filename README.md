@@ -1,6 +1,6 @@
-# 📝 Gerenciador de Tarefas em Python
+# 📝 Lista de Tarefas em Python
 
-Este é o meu primeiro projeto prático desenvolvido em Python. O objetivo principal foi aplicar conceitos fundamentais de lógica de programação, manipulação de listas e estruturas de repetição, consolidando o aprendizado inicial no curso de **Desenvolvimento de Sistemas**.
+Este é o meu segundo projeto prático desenvolvido em Python. O objetivo principal foi aplicar conceitos fundamentais de lógica de programação, manipulação de listas e estruturas de repetição, consolidando o aprendizado inicial no curso de **Desenvolvimento de Sistemas**.
 
 ---
 
@@ -27,7 +27,7 @@ O script funciona via linha de comando (terminal) e permite:
 2. Clone este repositório ou baixe o arquivo `gerenciador.py`.
 3. Abra o terminal na pasta do arquivo e execute o comando:
    ```bash
-   python gerenciador.py
+   python to_do_list.py
 
 ## 📈 Evolução do Projeto
 
